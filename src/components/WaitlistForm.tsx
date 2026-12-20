@@ -270,9 +270,11 @@ export function WaitlistForm({
                 placeholder="you@example.com"
                 aria-invalid={status === "error"}
                 aria-describedby={message ? feedbackId : undefined}
-                className={`flex-1 ${
-                  isCompact ? "h-[52px] rounded-full px-5" : "h-[60px] rounded-[20px] px-5"
-                } bg-[var(--surface)] border text-[16px] text-[var(--text)] placeholder:text-[var(--text-aa-muted)]/75 focus:border-[var(--primary)] transition-colors disabled:opacity-65 ${
+                className={`flex-none sm:flex-1 w-full sm:w-auto box-border h-[56px] min-h-[56px] sm:min-h-0 py-0 px-[20px] leading-normal text-[16px] bg-[var(--surface)] border text-[var(--text)] placeholder:text-[var(--text-2)] sm:placeholder:text-[var(--text-aa-muted)]/75 focus:border-[var(--primary)] transition-colors disabled:opacity-65 ${
+                  isCompact
+                    ? "rounded-[20px] sm:rounded-full sm:h-[52px]"
+                    : "rounded-[20px] sm:h-[60px]"
+                } ${
                   status === "error"
                     ? "border-[#B96E59]"
                     : "border-[var(--border)]"
@@ -283,9 +285,11 @@ export function WaitlistForm({
                 type="submit"
                 variant="primary"
                 disabled={status === "loading"}
-                className={`${
-                  isCompact ? "!h-[52px] !px-6" : "!h-[60px] !px-7"
-                } shrink-0 min-h-[44px]`}
+                className={`w-full sm:w-auto !h-[56px] shrink-0 min-h-[44px] ${
+                  isCompact
+                    ? "sm:!h-[52px] sm:!px-6"
+                    : "sm:!h-[60px] sm:!px-7"
+                }`}
               >
                 {status === "loading" ? (
                   <span className="inline-flex items-center gap-2">
