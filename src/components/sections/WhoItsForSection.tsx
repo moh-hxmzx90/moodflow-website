@@ -3,12 +3,12 @@ import { Reveal } from "../Reveal";
 
 const AUDIENCES = [
   {
-    title: "For the one who journals.",
+    title: "For the ones who journal.",
     body: "Keep a diary on your phone that's actually private.",
     offsetClass: "lg:translate-y-0",
   },
   {
-    title: "For the one who can't find the words.",
+    title: "For the ones who can't find the words.",
     body: "A mood or a voice note can say enough.",
     offsetClass: "lg:translate-y-[64px]",
   },
