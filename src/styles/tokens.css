@@ -1,0 +1,98 @@
+/* ==========================================================================
+   MoodFlow Design Tokens
+   Warm, paper-journal palette with Light & Dark themes
+   ========================================================================== */
+
+:root {
+  /* Light Theme (Default) */
+  --bg: #F1E5D9;              /* Warm Sand */
+  --surface: #FCF8F3;         /* Soft Cream */
+  --surface-subtle: #EADBD0;
+  --surface-elevated: #FCF8F3;
+  --surface-nav: rgba(252, 248, 243, 0.9);
+
+  --primary: #A86F68;         /* Dusty Rosewood */
+  --primary-pressed: #925D58;
+  --on-primary: #FCF8F3;      /* Soft Cream on Rosewood */
+  --secondary: #B87558;       /* Terracotta */
+  --anchor: #49372F;          /* Cocoa */
+
+  --text: #3E302B;
+  --text-2: #7D6E66;
+  --text-aa-muted: #655750;   /* >= 4.5:1 AA contrast for small captions on --bg */
+  --border: #E4D6CB;
+  --clay: #D8B9A8;
+  --olive: #85846D;
+  --muted-natural: #85846D;
+
+  /* Cocoa section always keeps warm dark anchor tones */
+  --cocoa-bg: #49372F;
+  --cocoa-surface: #392923;
+  --cocoa-text: #F5EDE5;
+  --cocoa-text-2: #D8B9A8;
+  --cocoa-border: rgba(245, 237, 229, 0.16);
+
+  /* Muted Mood Colors */
+  --mood-happy: #C89B61;
+  --mood-excited: #CC9A5E;
+  --mood-loved: #C18A86;
+  --mood-calm: #92977B;
+  --mood-grateful: #B79565;
+  --mood-sad: #A78380;
+  --mood-lonely: #A37F7C;
+  --mood-anxious: #B98265;
+  --mood-angry: #B96E59;
+  --mood-tired: #A49A8F;
+  --mood-numb: #9B9288;
+  --mood-broken: #A87878;
+
+  /* Radius & Shadow */
+  --radius-input: 12px;
+  --radius-card: 20px;
+  --radius-panel: 32px;
+  --radius-full: 9999px;
+  --shadow-soft: 0 20px 60px -20px rgba(73, 55, 47, 0.18);
+  --atmo-opacity: 0.16;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --nav-height: 72px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 200ms;
+  --duration-standard: 500ms;
+  --duration-reveal: 900ms;
+  --duration-theme: 400ms;
+}
+
+[data-theme="dark"] {
+  --bg: #211916;
+  --surface: #2D211D;
+  --surface-subtle: #352722;
+  --surface-elevated: #392923;
+  --surface-nav: rgba(45, 33, 29, 0.9);
+
+  --primary: #C58A82;
+  --primary-pressed: #D39A91;
+  --on-primary: #211916;      /* Warm dark ink for AA contrast on lighter dark-mode Rosewood */
+  --secondary: #CF8A6B;
+  --anchor: #49372F;
+
+  --text: #F5EDE5;
+  --text-2: #C7B5A9;
+  --text-aa-muted: #C7B5A9;
+  --border: #554139;
+  --clay: #D8B9A8;
+  --olive: #A4A58A;
+  --muted-natural: #A4A58A;
+
+  --cocoa-bg: #392923;
+  --cocoa-surface: #2D211D;
+  --cocoa-text: #F5EDE5;
+  --cocoa-text-2: #C7B5A9;
+  --cocoa-border: #554139;
+
+  --shadow-soft: 0 20px 60px -20px rgba(14, 9, 7, 0.45);
+  --atmo-opacity: 0.12;
+}
